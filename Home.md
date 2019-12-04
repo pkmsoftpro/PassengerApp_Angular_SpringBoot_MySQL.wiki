@@ -1,7 +1,5 @@
 Welcome to the PassengerApp_Angular_SpringBoot_MySQL wiki!
 
-Welcome to the PassengerApp_Angular_SpringBoot_MySQL wiki!
-
 # Spring Boot Application is provide [here](https://github.com/pkmsoftpro/PassengerApp_Angular_SpringBoot_MySQL/tree/springboot_crud_mysql):  
   ```https://github.com/pkmsoftpro/PassengerApp_Angular_SpringBoot_MySQL/tree/springboot_crud_mysql```
 
